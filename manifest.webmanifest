@@ -1,0 +1,18 @@
+{
+  "name": "BioEpoch — The Living Chronicle of Life Science",
+  "short_name": "BioEpoch",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101923",
+  "theme_color": "#101923",
+  "description": "Explore the people, ideas and milestones that shaped biology.",
+  "icons": [
+    {
+      "src": "./assets/bioepoch-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
