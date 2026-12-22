@@ -79,5 +79,11 @@ window.BIOEPOCH_DATA = {
     ["Embryology","Embryonic development, comparative embryology, fertilization and plant embryo culture."],
     ["Human Physiology","Circulation, organ systems, tissue function and integrated human body processes."],
     ["Biotechnology","Recombinant DNA, genetic engineering and the application of biological systems."]
-  ].map((s,i)=>({id:"s"+i,name:s[0],description:s[1]}))
+  ].map((s,i)=>({id:"s"+i,name:s[0],description:s[1]})),
+  matrix: [
+    ["Molecular Biology",22,18],["Plant Physiology",15,15],["Taxonomy",10,14],["Ecology",12,12],
+    ["Evolution",11,11],["Genetics",11,11],["Cell Biology",10,10],["Biochemistry",7,7],
+    ["Plant Anatomy",2,5],["Microbiology",5,4],["Virology",4,4],["Embryology",2,4],
+    ["Human Physiology",2,3],["Biotechnology",2,2]
+  ].map((m,i)=>({id:"m"+i,field:m[0],pioneers:m[1],breakthroughs:m[2]}))
 };
