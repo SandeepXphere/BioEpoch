@@ -9,20 +9,24 @@ BioEpoch is a student-led educational digital atlas documenting the people, idea
 ## Current digital atlas features
 
 - Responsive mobile-first interface with dark and light themes.
-- Searchable historical chronology and fourteen-subject map with subject-area filtering.
-- Pioneer profiles with contribution summaries and external reference links.
-- Biology glossary with searchable definitions.
-- Learning lab with short knowledge-check quizzes and explanations.
+- Searchable chronology with field filters and detail views.
+- Complete 115-entry Hall of Pioneers index transcribed from Foundation Era 2.0, with the publication's field and attributed-breakthrough counts.
+- 118 individually itemized Compendium milestone records, with descriptions and associated pioneers.
+- Fourteen subject collections aligned with the fourteen chapters in the print Compendium.
+- BioEpoch Matrix dashboard reproducing the book's discipline-wise pioneer and breakthrough totals.
+- Searchable biology glossary and short knowledge-check quiz with explanations.
 - Personal library: save/unsave profiles and milestones locally on the device.
 - Export saved record IDs as a JSON file.
 - Progressive Web App manifest and service-worker caching for core application files.
-- Android application wrapper with a custom launcher icon, loading progress, browser-style back navigation and a connection-error retry screen.
+- Android WebView wrapper with a custom launcher icon, loading progress, back navigation and a connection-error retry screen.
 
-## Collection size and editorial scope
+## Collection size and editorial note
 
-The current digital starter dataset contains **26 pioneer profiles, 30 historical milestones and 20 glossary terms**. These records are a curated starter collection, not the complete content of the print publications.
+The digital index currently contains **115 pioneer records, 118 individually itemized milestone records, 14 subject collections and 20 glossary terms**.
 
-BioEpoch Foundation Era 2.0 (published 29 June 2026) is described in its publication materials as containing 115 pioneers, 120+ breakthroughs, 14 subject timelines and more than 2,300 years of chronology. The full publication database, original book PDFs and page scans have not yet been imported into this repository. The site deliberately distinguishes the available digital starter dataset from those publication totals.
+The printed BioEpoch Matrix reports **120 breakthroughs** across its fourteen fields. The extracted detailed Compendium lists currently itemize 118 entries. The app displays the printed Matrix totals separately and flags the two-record discrepancy rather than inventing missing discoveries. This reconciliation should be checked against the original page layout before claiming a 120-entry digital chronology.
+
+The 115 pioneer records and the 118 milestone summaries are transcribed or carefully paraphrased from the author's Foundation Era 2.0 source edition. Selected pioneer records also include expanded contribution notes and external reference links. More extensive biographies, academic backgrounds, geographic origins and individually researched impact assessments remain future editorial work.
 
 ## Publications
 
@@ -31,32 +35,22 @@ BioEpoch Foundation Era 2.0 (published 29 June 2026) is described in its publica
 
 ## Android app
 
-The Android app is a native Android WebView shell that loads the hosted BioEpoch web application. It needs an internet connection for the first visit and for current online content. The web app's service worker can cache its core files after they have loaded successfully, allowing the web interface and bundled starter dataset to reopen offline in supported browsers/WebViews.
+The Android app is a native Android WebView shell that loads the hosted BioEpoch web application. It requires an internet connection for the first visit and current online content. After the application files have loaded successfully, the service worker can cache the core interface and bundled dataset for offline reopening in supported browsers and WebViews.
 
-A debug APK is automatically built by GitHub Actions when Android project files change:
+A debug APK is built by GitHub Actions when Android project files change:
 1. Open [Android build workflow](https://github.com/SandeepXphere/BioEpoch/actions/workflows/build-android.yml).
 2. Select the latest successful run.
 3. Download the **BioEpoch-debug-apk** artifact ZIP and extract the APK.
 
 The workflow produces a debug APK for testing, not a signed Google Play release.
 
-## Run locally
-
-Requirements: JDK 17, Android SDK platform 35 and Gradle 8.7.
-
-```bash
-cd android-app
-gradle assembleDebug
-```
-
-APK output: `android-app/app/build/outputs/apk/debug/app-debug.apk`.
-
 ## Next development milestones
 
-- Import the complete verified pioneer and breakthrough index from the source publications.
-- Add individual subject collections and detailed discovery essays with source references.
-- Add full-text book reading and offline PDF storage once the original PDF files are available.
-- Add a native reading experience, bookmarks, notes, reading progress and accessibility options.
+- Reconcile the two missing itemized Compendium records against the source PDF.
+- Add researched biographies, academic backgrounds and source bibliographies for all 115 pioneers.
+- Add detailed breakthrough explainers, discovery-chain links and carefully reviewed impact classifications.
+- Add verified geographic origins and discovery locations before building the global map.
+- Add a full book reader and offline PDF storage after the author approves public hosting of the PDF.
 - Prepare a signed release build and Play Store compliance package.
 
 ## Contact
