@@ -14,6 +14,7 @@ BioEpoch is a student-led educational digital atlas documenting the people, idea
 - 118 individually itemized Compendium milestone records, with descriptions and associated pioneers.
 - Fourteen subject collections aligned with the fourteen chapters in the print Compendium.
 - BioEpoch Matrix dashboard reproducing the book's discipline-wise pioneer and breakthrough totals.
+- Dedicated books, discovery-chain and project-about sections.
 - Searchable biology glossary and short knowledge-check quiz with explanations.
 - Personal library: save/unsave profiles and milestones locally on the device.
 - Export saved record IDs as a JSON file.
