@@ -64,19 +64,19 @@ window.BIOEPOCH_DATA = {
     ["Allele","One of the alternative forms of a gene at a particular locus."],["Antibody","A protein produced by B cells that specifically binds an antigen."],["Apoptosis","A regulated form of programmed cell death."],["Bioinformatics","Use of computational methods to store, analyze and interpret biological data."],["Cell theory","The principle that organisms are composed of cells and cells arise from pre-existing cells."],["CRISPR","A microbial adaptive immune system adapted as a programmable genome-editing technology."],["Enzyme","A biological catalyst that accelerates a chemical reaction."],["Epigenetics","Heritable or persistent changes in gene activity that do not require changes to DNA sequence."],["Genome","The complete genetic material of an organism or cell."],["Genotype","The genetic constitution of an organism at one or more loci."],["Homeostasis","Maintenance of relatively stable internal conditions."],["Microbiome","The community of microorganisms in a defined environment, often considered with their genes and functions."],["Mutation","A change in genetic material."],["PCR","Polymerase chain reaction; a method to amplify selected DNA sequences."],["Phenotype","Observable characteristics resulting from genotype and environment."],["Phylogeny","The evolutionary history and relationships of organisms or groups."],["Plasmid","A DNA molecule, usually circular, that replicates independently of chromosomal DNA."],["Proteome","The set of proteins expressed by a cell, tissue or organism under defined conditions."],["Taxonomy","The science of naming and classifying organisms."],["Vaccine","A preparation that trains the immune system to recognize and respond to a pathogen or antigen."]
   ].map((g,i)=>({id:"g"+i,term:g[0],definition:g[1]})),
   subjects: [
-    ["Cell Biology","Cells, organelles, membranes, division and the architecture of living systems."],
-    ["Microbiology","Bacteria, archaea, viruses, fungi, microbial ecology and infectious disease."],
-    ["Genetics","Inheritance, chromosomes, genes, variation, mutations and genetic analysis."],
-    ["Evolution","Natural selection, adaptation, speciation, phylogeny and biodiversity."],
-    ["Biochemistry","Biomolecules, enzymes, metabolism, energy and molecular reactions."],
-    ["Physiology","How organs, tissues and organisms perform and regulate life functions."],
-    ["Immunology","Innate and adaptive immunity, antibodies, vaccines and immune disorders."],
-    ["Medicine","Clinical discovery, diagnosis, therapeutics, public health and prevention."],
-    ["Neuroscience","Neurons, nervous systems, neural signalling, behaviour and cognition."],
-    ["Ecology","Interactions among organisms, populations, communities and environments."],
-    ["Botany","Plant structure, function, diversity, development and plant-microbe relations."],
-    ["Zoology","Animal diversity, anatomy, physiology, behaviour and development."],
-    ["Biotechnology","Biological systems and tools used in medicine, agriculture and industry."],
-    ["Molecular Biology","DNA, RNA, gene expression, proteins and molecular mechanisms."]
+    ["Molecular Biology","DNA, RNA, genes, gene expression, protein synthesis and molecular mechanisms."],
+    ["Plant Physiology","Photosynthesis, plant growth, hormones, transport and environmental responses."],
+    ["Taxonomy","Classification, nomenclature, systematics and the history of organizing biodiversity."],
+    ["Ecology","Populations, communities, ecosystems, species interactions and biodiversity."],
+    ["Evolution","Natural selection, speciation, adaptation, population genetics and evolutionary theory."],
+    ["Genetics","Inheritance, chromosomes, gene mapping, variation and the foundations of heredity."],
+    ["Cell Biology","Cell structure, membranes, organelles, cell theory and cellular organization."],
+    ["Biochemistry","Biomolecules, enzymes, metabolism, protein structure and biochemical pathways."],
+    ["Plant Anatomy","Plant tissues, vascular systems, anatomy, structure and development."],
+    ["Microbiology","Microorganisms, microbial discovery, staining, germ theory and antibiotics."],
+    ["Virology","Viruses, infectious agents, viral structure and the discovery of viroids."],
+    ["Embryology","Embryonic development, comparative embryology, fertilization and plant embryo culture."],
+    ["Human Physiology","Circulation, organ systems, tissue function and integrated human body processes."],
+    ["Biotechnology","Recombinant DNA, genetic engineering and the application of biological systems."]
   ].map((s,i)=>({id:"s"+i,name:s[0],description:s[1]}))
 };
