@@ -9,7 +9,7 @@ BioEpoch is a student-led educational digital atlas documenting the people, idea
 ## Current digital atlas features
 
 - Responsive mobile-first interface with dark and light themes.
-- Searchable historical chronology and subject-area filtering.
+- Searchable historical chronology and fourteen-subject map with subject-area filtering.
 - Pioneer profiles with contribution summaries and external reference links.
 - Biology glossary with searchable definitions.
 - Learning lab with short knowledge-check quizzes and explanations.
