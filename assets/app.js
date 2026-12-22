@@ -6,7 +6,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem('be:'+k))??d}ca
 state={tab:'home',query:'',field:'all',sort:'chronological',saved:store.get('saved',[]),quizIndex:0,quizScore:0,quizDone:false};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-');
-const fields=[...new Set([...D.events.map(x=>x.field),...D.pioneers.map(x=>x.field)])].sort();
+const fields=[...new Set([...D.events.map(x=>x.field),...D.pioneers.map(x=>x.field),...(D.subjects||[]).map(x=>x.name)])].sort();
 const quiz=[
 {q:'Who described the circulation of blood in 1628?',a:['William Harvey','Robert Hooke','Gregor Mendel','Louis Pasteur'],c:0,e:'Harvey published De Motu Cordis in 1628.'},
 {q:'Which scientist is associated with the term “cell” after observing cork?',a:['Theodor Schwann','Robert Hooke','Rudolf Virchow','Carl Linnaeus'],c:1,e:'Hooke used the term cell in Micrographia (1665).'},
