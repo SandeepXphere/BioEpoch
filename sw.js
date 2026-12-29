@@ -1,12 +1,5 @@
-const CACHE='bioepoch-observatory-v9';
+const CACHE='bioepoch-observatory-v10';
 const CORE=['./','./index.html','./manifest.webmanifest','./assets/bioepoch-mark.svg','./assets/app.css','./assets/data.js','./assets/app.js'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{
- if(event.request.method!=='GET')return;
- const url=new URL(event.request.url);if(url.origin!==self.location.origin)return;
- event.respondWith(caches.match(event.request).then(cached=>{
-  const network=fetch(event.request).then(response=>{if(response&&response.ok){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}return response;});
-  return cached||network.catch(()=>caches.match('./index.html'));
- }));
-});
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE);await self.skipWaiting()})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('bioepoch-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
+self.addEventListener('fetch',event=>{const req=event.request;if(req.method!=='GET')return;const url=new URL(req.url);if(url.origin!==self.location.origin)return;if(req.mode==='navigate'){event.respondWith((async()=>{try{const res=await fetch(req);if(res.ok)(await caches.open(CACHE)).put('./index.html',res.clone());return res}catch(_){return await caches.match('./index.html')||new Response('BioEpoch is offline. Reconnect and reload.',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}})}})());return}event.respondWith((async()=>{const cache=await caches.open(CACHE),cached=await cache.match(req);if(cached)return cached;try{const res=await fetch(req);if(res.ok)cache.put(req,res.clone());return res}catch(_){return new Response('This resource is unavailable offline.',{status:503,headers:{'Content-Type':'text/plain;charset=utf-8'}})}})())});
