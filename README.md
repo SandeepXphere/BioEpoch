@@ -8,6 +8,8 @@ BioEpoch is a student-led educational digital atlas documenting the people, idea
 
 ## Current digital atlas features
 
+The integrated Observatory Atlas update adds a refined navy-and-gold archival design, system-font offline typography, three display themes, a dataset-driven analytics dashboard, publication desk with reading progress, and a local research workspace with notes, citation formatting and JSON backup/restore.
+
 - Responsive mobile-first interface with dark and light themes.
 - Searchable chronology with field filters and detail views.
 - Complete 115-entry Hall of Pioneers index transcribed from Foundation Era 2.0, with the publication's field and attributed-breakthrough counts.
@@ -15,6 +17,11 @@ BioEpoch is a student-led educational digital atlas documenting the people, idea
 - Fourteen subject collections aligned with the fourteen chapters in the print Compendium.
 - BioEpoch Matrix dashboard reproducing the book's discipline-wise pioneer and breakthrough totals.
 - Dedicated books, discovery-chain and project-about sections.
+- Dataset-driven analytics dashboard with explicit 118-vs-120 editorial note.
+- Research workspace with local notes, citation builder and portable JSON backup/restore.
+- Publication desk with edition links and locally saved reading progress.
+- Observatory dark, light and archival vellum themes.
+- System-font typography without external font CDN dependency.
 - Searchable biology glossary and short knowledge-check quiz with explanations.
 - Personal library: save/unsave profiles and milestones locally on the device.
 - Export saved record IDs as a JSON file.
