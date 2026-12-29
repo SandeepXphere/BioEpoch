@@ -10,7 +10,7 @@
 <header class="top"><div class="top-inner">
 <a class="brand" href="./" aria-label="BioEpoch home"><img src="./assets/bioepoch-mark.svg" alt="BioEpoch Golden Compass emblem"><span>BIOEPOCH<small>THE LIVING CHRONICLE</small></span></a>
 <button class="iconbtn hamb" id="hamb" aria-label="Open section navigation" aria-expanded="false" aria-controls="nav">☰ <span class="hamb-label">Sections</span></button>
-<nav class="nav" id="nav" aria-label="Main navigation">
+<nav class="nav" id="nav" aria-label="Main navigation" aria-hidden="true">
 <button data-tab="home" class="active">Overview</button><button data-tab="timeline">Chronology</button><button data-tab="pioneers">Pioneers</button><button data-tab="subjects">Subjects</button><button data-tab="matrix">Matrix</button><button data-tab="chain">Discovery chain</button><button data-tab="books">Books</button><button data-tab="glossary">Glossary</button><button data-tab="about">About</button><button data-tab="research">Research desk</button><button data-tab="analytics">Analytics</button><button data-tab="reader">Reader</button><button data-tab="quiz">Study lab</button><button data-tab="workspace">Workspace</button><button data-tab="saved">My library</button>
 </nav><div class="top-actions"><button class="iconbtn hide-mobile" id="export" title="Export saved library">Export</button><button class="iconbtn" id="theme" title="Toggle theme" aria-label="Toggle light and dark theme">◐</button></div>
 </div></header>
@@ -18,7 +18,7 @@
 <main class="workspace"><div id="content" aria-live="polite"></div></main>
 <footer class="footer"><div class="footerin"><span>© 2026 BioEpoch · Created by Sandeep Ahuja</span><span>Independent student-led educational project · <a href="https://github.com/SandeepXphere/BioEpoch" target="_blank" rel="noopener">Open source repository ↗</a></span></div></footer>
 </div>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modalbox"><button class="close" id="modalClose" aria-label="Close dialog">✕</button><div id="modalContent"></div></div></div><div class="toast" id="toast" role="status"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"><div class="modalbox"><button class="close" id="modalClose" aria-label="Close dialog">✕</button><div id="modalContent"></div></div></div><div class="toast" id="toast" role="status"></div>
 <script src="./assets/data.js"></script><script src="./assets/app.js"></script>
 <script>if('serviceWorker'in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));</script>
 </body></html>
