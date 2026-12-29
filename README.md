@@ -78,3 +78,12 @@ The workflow produces a debug APK for testing, not a signed Google Play release.
 - Improved section navigation for narrow phones, tablets and desktop: the section drawer is available at every width, has clear open/close state, and uses a responsive grid on small screens.
 - Added responsive resource cards and updated the offline cache version.
 - External reference pages are curated links, not copied into the app. They may require an internet connection and should be consulted for source-level verification.
+
+
+## Professional usability and reliability pass
+- Refined section navigation into an accessible drawer across desktop, tablet and mobile.
+- Added direct section hash navigation and browser history support.
+- Corrected chronology sorting using parsed historical year values, including BCE.
+- Kept workspace tools visible on narrow screens and improved focus-visible and reduced-motion behaviour.
+- Reworked offline caching to use network-first navigation and cache-first static assets, avoiding HTML being returned as a missing CSS or JavaScript asset.
+- Refined distinct dark, light and vellum themes.
