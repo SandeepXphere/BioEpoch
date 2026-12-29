@@ -69,3 +69,12 @@ The workflow produces a debug APK for testing, not a signed Google Play release.
 - X: [@Bio_epoch](https://x.com/Bio_epoch)
 
 © 2026 Sandeep Ahuja · BioEpoch. Independent student-led educational project.
+
+
+## Research desk and navigation update (29 December 2026)
+
+- Added a curated **Research desk** linking BioEpoch's public destinations and selected institutional references from NHGRI, NCBI Bookshelf, OpenStax, Wellcome, NCERT and Cold Spring Harbor Laboratory.
+- Added a vector adaptation of the **Golden Compass** emblem shown on the Foundation Era 2.0 cover as the shared site favicon and header mark; it is also referenced by the installable web-app manifest.
+- Improved section navigation for narrow phones, tablets and desktop: the section drawer is available at every width, has clear open/close state, and uses a responsive grid on small screens.
+- Added responsive resource cards and updated the offline cache version.
+- External reference pages are curated links, not copied into the app. They may require an internet connection and should be consulted for source-level verification.
