@@ -5,14 +5,14 @@
   "scope": "./",
   "display": "standalone",
   "background_color": "#101923",
-  "theme_color": "#101923",
+  "theme_color": "#09111d",
   "description": "A responsive, searchable atlas of biological history, scientific pioneers and trusted research references.",
   "icons": [
     {
       "src": "./assets/bioepoch-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
